@@ -272,7 +272,7 @@
     "recur_type": "",
     "recur_value": "",
     "recur_note": "",
-    "progress": "",
+    "progress": "接项目组同步，固件测试过程出现问题，delay至12.11完成（周五）",
     "submit_url": "",
     "status": "未完成",
     "livox_confirm": "未完成",
@@ -280,8 +280,8 @@
     "status_done_at": "",
     "created_by_email": "chensiqi@hekongtek.com",
     "created_by": "肖媛",
-    "updated_at": "2026-11-16 09:10",
-    "updated_by": "肖媛"
+    "updated_at": "2026-11-30 03:41",
+    "updated_by": "Wei.ma"
   },
   {
     "id": 14,
