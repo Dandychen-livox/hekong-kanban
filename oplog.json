@@ -782,5 +782,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知1人，成功1"
+  },
+  {
+    "time": "2026-11-30 01:23:46",
+    "operator": "Nathan.song",
+    "action": "编辑事项",
+    "item_id": 18,
+    "item_name": "按照标准行业更新23-26年10月全量出",
+    "detail": "进展:已通过微信提供；状态→完成；Livox确认→完成；责任人→肖媛；优先级→高"
   }
 ]
