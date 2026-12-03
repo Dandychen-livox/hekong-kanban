@@ -854,5 +854,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "karson.chen@livoxtech.com（管理员）"
+  },
+  {
+    "time": "2026-12-03 10:51:35",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知2人，成功1；未匹配邮箱:马伟"
   }
 ]
