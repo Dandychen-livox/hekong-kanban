@@ -942,5 +942,13 @@
     "item_id": 20,
     "item_name": "全量客户清单更新",
     "detail": ""
+  },
+  {
+    "time": "2026-12-09 02:58:51",
+    "operator": "Nathan.song",
+    "action": "编辑事项",
+    "item_id": 20,
+    "item_name": "全量客户清单预测更新",
+    "detail": "进展:；状态→未完成；Livox确认→未完成；责任人→李素然；优先级→中"
   }
 ]
