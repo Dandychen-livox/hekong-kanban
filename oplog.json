@@ -926,5 +926,13 @@
     "item_id": 16,
     "item_name": "Avia2测试报告15篇",
     "detail": "进展:；状态→未完成；Livox确认→完成；责任人→崔宇；优先级→中"
+  },
+  {
+    "time": "2026-12-09 02:57:36",
+    "operator": "Nathan.song",
+    "action": "新增事项",
+    "item_id": 19,
+    "item_name": "BP宣导",
+    "detail": ""
   }
 ]
