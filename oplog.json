@@ -910,5 +910,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知3人，成功2；未匹配邮箱:马伟"
+  },
+  {
+    "time": "2026-12-09 02:42:32",
+    "operator": "Nathan.song",
+    "action": "编辑事项",
+    "item_id": 17,
+    "item_name": "汇总26年市场资料（行业洞察分析、展会复",
+    "detail": "进展:；状态→未完成；Livox确认→完成；责任人→赵玉东；优先级→低"
   }
 ]
