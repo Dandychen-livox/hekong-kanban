@@ -934,5 +934,13 @@
     "item_id": 19,
     "item_name": "BP宣导",
     "detail": ""
+  },
+  {
+    "time": "2026-12-09 02:58:41",
+    "operator": "Nathan.song",
+    "action": "新增事项",
+    "item_id": 20,
+    "item_name": "全量客户清单更新",
+    "detail": ""
   }
 ]
