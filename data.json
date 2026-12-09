@@ -457,5 +457,30 @@
     "created_by": "Nathan.song",
     "updated_at": "2026-12-09 02:58",
     "updated_by": "Nathan.song"
+  },
+  {
+    "id": 21,
+    "date": "2026-12-09",
+    "item": "27年BP目标拆解",
+    "submit": "细化后目标的拆解补充",
+    "ddl": "2026-12-24",
+    "initiator": "Nathan",
+    "person": "赵玉东",
+    "livox": "Nathan",
+    "priority": "中",
+    "recurring": false,
+    "recur_type": "",
+    "recur_value": "",
+    "recur_note": "",
+    "progress": "",
+    "submit_url": "",
+    "status": "未完成",
+    "livox_confirm": "未完成",
+    "completed_at": "",
+    "status_done_at": "",
+    "created_by_email": "songzhiyu@livoxtech.com",
+    "created_by": "Nathan.song",
+    "updated_at": "2026-12-09 03:00",
+    "updated_by": "Nathan.song"
   }
 ]
