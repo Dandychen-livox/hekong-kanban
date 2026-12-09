@@ -998,5 +998,13 @@
     "item_id": 21,
     "item_name": "27年BP目标拆解+代理述职PPT",
     "detail": "进展:；状态→未完成；Livox确认→未完成；责任人→赵玉东；优先级→中"
+  },
+  {
+    "time": "2026-12-09 23:47:43",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知3人，成功2；未匹配邮箱:马伟"
   }
 ]
