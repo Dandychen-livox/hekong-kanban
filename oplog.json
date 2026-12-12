@@ -1022,5 +1022,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知3人，成功2；未匹配邮箱:马伟"
+  },
+  {
+    "time": "2026-12-12 02:41:40",
+    "operator": "系统",
+    "action": "发送周报",
+    "item_id": null,
+    "item_name": null,
+    "detail": "收件12人：xiaodanchen@livoxtech.com,songzhiyu@livoxtech.com,Jessica.li@livoxtech.com,karson.chen@livoxtech.com,wei.ma@livoxtech.com,kerwin.wang@livoxtech.com,yudongzhao@hekongtek.com,yefan@hekongtek.com,suranli@hekongtek.com,chensiqi@hekongtek.com,yu.cui@hekongtek.com,mengyong@hekongtek.com；成功"
   }
 ]
