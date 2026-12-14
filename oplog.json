@@ -1046,5 +1046,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知3人，成功2；未匹配邮箱:马伟"
+  },
+  {
+    "time": "2026-12-14 06:08:30",
+    "operator": "李素然",
+    "action": "公开填写",
+    "item_id": 20,
+    "item_name": "全量客户清单预测更新",
+    "detail": "进展:微信已提交；状态→完成"
   }
 ]
