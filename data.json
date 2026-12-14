@@ -422,16 +422,16 @@
     "recur_type": "",
     "recur_value": "",
     "recur_note": "",
-    "progress": "",
+    "progress": "微信已提交",
     "submit_url": "",
-    "status": "未完成",
+    "status": "完成",
     "livox_confirm": "未完成",
     "completed_at": "",
-    "status_done_at": "",
+    "status_done_at": "2026-12-14 06:08",
     "created_by_email": "songzhiyu@livoxtech.com",
     "created_by": "Nathan.song",
-    "updated_at": "2026-12-09 02:58",
-    "updated_by": "Nathan.song"
+    "updated_at": "2026-12-14 06:08",
+    "updated_by": "李素然"
   },
   {
     "id": 21,
