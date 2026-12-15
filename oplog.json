@@ -1054,5 +1054,13 @@
     "item_id": 20,
     "item_name": "全量客户清单预测更新",
     "detail": "进展:微信已提交；状态→完成"
+  },
+  {
+    "time": "2026-12-15 05:55:22",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知3人，成功2；未匹配邮箱:马伟"
   }
 ]
