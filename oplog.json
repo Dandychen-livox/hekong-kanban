@@ -1110,5 +1110,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知3人，成功0；未匹配邮箱:马伟；发送失败:崔宇/赵玉东"
+  },
+  {
+    "time": "2026-12-28 19:37:26",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知3人，成功0；未匹配邮箱:马伟；发送失败:崔宇/赵玉东"
   }
 ]
